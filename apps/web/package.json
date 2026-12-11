@@ -1,15 +1,15 @@
 {
 	"name": "@startime/web",
-	"version": "0.2.44",
+	"version": "0.2.45",
 	"private": true,
 	"type": "module",
 	"dependencies": {
 		"@base-ui/react": "^1.7.0",
-		"@lingui/core": "^6.6.0",
-		"@lingui/react": "^6.6.0",
+		"@lingui/core": "^6.12.0",
+		"@lingui/react": "^6.12.0",
 		"@mdx-js/loader": "^3.1.1",
 		"@mdx-js/react": "^3.1.1",
-		"@next/mdx": "^16.3.1",
+		"@next/mdx": "^16.5.1",
 		"@startime/db": "workspace:*",
 		"@startime/env": "workspace:*",
 		"@startime/print": "workspace:*",
@@ -21,6 +21,8 @@
 		"clsx": "^2.1.1",
 		"lucide-react": "^1.31.0",
 		"next-themes": "^0.4.6",
+		"react": "19.2.8",
+		"react-dom": "19.2.8",
 		"recharts": "3.8.0",
 		"remark-gfm": "^4.0.1",
 		"remark-github-blockquote-alert": "^2.1.0",
@@ -45,9 +47,10 @@
 		"initVersion": "7.40.0"
 	},
 	"devDependencies": {
-		"@lingui/cli": "^6.6.0",
-		"@lingui/format-po": "^6.6.0",
-		"@lingui/swc-plugin": "^6.6.0",
+		"@babel/core": "^7",
+		"@lingui/babel-plugin-lingui-macro": "^6.12.0",
+		"@lingui/cli": "^6.12.0",
+		"@lingui/format-po": "^6.12.0",
 		"@types/mdx": "^2.0.14",
 		"tailwindcss": "^4.3.3"
 	}
